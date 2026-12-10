@@ -8,9 +8,9 @@ Florion is an ESP32-based embedded systems and IoT prototype for monitoring plan
 
 ## Prototype
 
-## Prototype
 
 ![Florion Hardware Prototype](images/florion-prototype.png.jpeg)
+
 *Prototype photograph from the project materials.*
 
 ## Main capabilities
